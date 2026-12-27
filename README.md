@@ -6,10 +6,10 @@ I came to this from virtual assistant work, so I've been the person doing the re
 
 ## Projects
 
-[First Monday invoicing](https://github.com/kathleen-automates/first-monday-invoicing) (finished demo)
-Bills project installments through QuickBooks on the first Monday of each month, once someone has approved them.
+[Monthly invoice automation](https://github.com/kathleen-automates/first-monday-invoicing) (finished demo)
+Bills project installments through QuickBooks each month, once someone has approved them. It holds anything with a wrong customer, project, amount or date, and only marks an invoice as sent when QuickBooks confirms it.
 
-Unpaid invoice follow-ups (in progress)
+Unpaid invoice follow-ups (finished demo)
 Picks up where the first one stops. It sends reminders at 3, 14 and 30 days overdue, and the final notice waits for approval.
 
 Med spa booking (in progress)
