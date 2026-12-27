@@ -6,7 +6,7 @@ I came to this from virtual assistant work, so I've been the person doing the re
 
 ## Projects
 
-[Monthly invoice automation](https://github.com/kathleen-automates/first-monday-invoicing) (finished demo)
+[Monthly invoice automation](https://github.com/kathleen-automates/monthly-invoice-automation) (finished demo)
 Bills project installments through QuickBooks each month, once someone has approved them. It holds anything with a wrong customer, project, amount or date, and only marks an invoice as sent when QuickBooks confirms it.
 
 Unpaid invoice follow-ups (finished demo)
